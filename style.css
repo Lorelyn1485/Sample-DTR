@@ -1,0 +1,596 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+
+}
+
+body {
+  background: #acd0ba;
+  padding: 20px;
+}
+
+#headers {
+   font-family: "Times New Roman", Times, serif;
+   color: #33473b;
+
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Header */
+.top {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.top h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #111;
+}
+
+/* Grid layout */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 20px;
+}
+
+/* Card styles */
+
+.card_input {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+}
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  transition: 0.3s ease;
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+/* Form fields */
+.row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+}
+
+input:focus {
+   background: #e5f7e8;
+}
+
+/* Buttons */
+.btns {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+button#saveBtn {
+  background: #587e66;
+  color: white;
+  flex: 1;
+}
+
+button.secondary {
+  background: #e5e7eb;
+  color: #111;
+  flex: 1;
+}
+
+button.danger {
+  background: #dc2626;
+  color: white;
+}
+
+/* Table styles */
+.tableHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  flex-wrap: wrap;
+}
+
+#search {
+  width: 250px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+.tableWrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 850px;
+}
+
+thead {
+  background: #111827;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+th, td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* Action buttons */
+.actionBtns {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.editBtn {
+  background: #376949;
+  color: white;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.deleteBtn {
+  background: #dc2626;
+  color: white;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* Footer buttons */
+.footerBtns {
+  margin-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Time input with “Now” button */
+.timeWithBtn {
+  display: flex;
+  gap: 6px;
+}
+
+.timeWithBtn input {
+  flex: 1;
+}
+
+.smallBtn {
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+  background: #587e66;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* Overall total */
+.overallTotal {
+  margin-top: 12px;
+  padding: 12px;
+  background: #f9fafb;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111;
+}
+
+.overallTotal strong {
+  font-size: 18px;
+  color: #2563eb;
+}
+
+/* Mobile cards */
+.mobileCards {
+  display: none;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dtrCard {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 12px;
+  background: #f9fafb;
+}
+
+.dtrCard .cardTop {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.dtrCard .infoGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dtrCard .infoBox {
+  flex: 1;
+}
+
+.dtrCard .cardActions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+/* Responsive */
+@media(max-width: 950px) {
+  .grid { grid-template-columns: 1fr; }
+  #search { width: 100%; }
+  .tableHeader { flex-direction: column; align-items: stretch; }
+  .row, .btns { flex-direction: column; }
+  .actionBtns { justify-content: center; }
+}
+
+@media(max-width: 650px) {
+  .tableWrap { display: none; }
+  .mobileCards { display: flex; }
+}
+
+/* Mobile cards: improved arrangement */
+.mobileCards {
+  display: none;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dtrCard {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Top row: Name + Date */
+.dtrCard .cardTop {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 700;
+  font-size: 16px;
+  color: #111;
+}
+
+/* Info section: Time In, Time Out, Total Hours */
+.dtrCard .infoGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dtrCard .infoBox {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #333;
+}
+
+.dtrCard .infoBox strong {
+  font-weight: 600;
+  color: #2563eb;
+}
+
+/* Remarks section */
+.dtrCard .remarks {
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #eee;
+  padding-top: 6px;
+  margin-top: 6px;
+}
+
+/* Card actions: Edit / Delete */
+.dtrCard .cardActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.dtrCard .cardActions button {
+  flex: 1;
+  font-size: 13px;
+  padding: 6px 8px;
+  border-radius: 8px;
+}
+
+.dtrCard .cardActions .editBtn {
+  background: #16a34a;
+  color: #fff;
+}
+
+.dtrCard .cardActions .deleteBtn {
+  background: #dc2626;
+  color: #fff;
+}
+
+/* Responsive adjustments */
+@media(max-width: 650px) {
+  .tableWrap { display: none; }
+  .mobileCards { display: flex; }
+}
+
+.headerControls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#toggleRecords {
+  background: #577963;
+  color: white;
+  width: 100px;
+  padding: 6px 2px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+#toggleRecords:hover {
+  opacity: 0.9;
+}
+
+#exportPDF {
+  background: #577963;
+  color: white;
+  width: 100px;
+  padding: 6px 2px;
+  border-radius: 8px;
+  display: block;
+  margin-left: auto;
+  border: none;
+  cursor: pointer;
+}
+
+#exportPDF:hover {
+  opacity: 0.9;
+}
+
+/* Modal overlay */
+.modal {
+  display: none; 
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background-color: rgba(0,0,0,0.6);
+  backdrop-filter: blur(2px);
+  transition: opacity 0.3s ease;
+}
+
+/* Modal content box */
+.modal-content {
+  background: #f4f9f4; /* lighter, soft color */
+  margin: 5% auto;
+  padding: 25px 20px;
+  width: 90%;
+  max-width: 450px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  animation: slideDown 0.3s ease;
+}
+
+/* Modal slide-down animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Close button */
+.modal .close {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  font-size: 26px;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.modal .close:hover {
+  color: #ff4d4d;
+}
+
+/* Modal form fields */
+.modal-content form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.modal-content form input {
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Update button inside modal */
+#updateBtn {
+  width: 100%;
+  padding: 10px;
+  background: #577963;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+#updateBtn:hover {
+  background-color: hsl(140, 60%, 35%);
+}
+
+/* Responsive for mobile */
+@media (max-width: 500px) {
+  .modal-content {
+    margin: 15% 10px;
+    padding: 20px 15px;
+  }
+}
+
+/* TIME BUTTONS CONTAINER */
+.timeWithBtn {
+  display: flex;
+  gap: 10px;
+}
+
+/* TIME BUTTON STYLING */
+.timeBtn {
+  flex: 1;
+  padding: 10px 0;
+  background: #5fa578;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: center;
+  transition: background 0.3s;
+}
+
+.timeBtn:hover {
+  background-color: #45a049;
+}
+
+/* OPTIONAL: Differentiate Time Out Button */
+.timeBtn.out {
+  background-color: #f44336; /* red for Time Out */
+}
+
+.timeBtn.out:hover {
+  background-color: #e53935;
+}
+
+/* SMALL BUTTON VERSION (if needed) */
+.timeBtn.small {
+  padding: 6px 0;
+  font-size: 0.9rem;
+}
+.msgBox{
+  display:none;
+  padding:12px 16px;
+  border-radius:10px;
+  margin-bottom:12px;
+  font-size:14px;
+  font-weight:600;
+}
+
+.msgBox.error{
+  display:block;
+  background:#ffe5e5;
+  color:#b10000;
+  border:1px solid #ffb3b3;
+}
+
+.msgBox.success{
+  display:block;
+  background:#e8fff0;
+  color:#0b6b2a;
+  border:1px solid #9ff0b8;
+}
+
+.btnCancel{
+  background:#777;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.btnDanger{
+  background:#e53935;
+  color:white;
+  border:none;
+  padding:10px 16px;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.btnCancel:hover{opacity:0.9;}
+.btnDanger:hover{opacity:0.9;}
